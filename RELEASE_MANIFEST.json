@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "vp_srvp_model.pth",
+      "run": "vp_srvp",
+      "sha256": "ea6b78297bb9054ef0015e91f4a47d6fc6eaebfab4121a51399f8e2658adac53",
+      "mb": 13.9
+    }
+  ]
+}
