@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| SRVP | `prediction.world_dynamics` | self_supervised (future frames are the target) | from_scratch, S budget | pass | 0.621 | 4 / 4 |
+| SRVP | `prediction.world_dynamics` | self_supervised (future frames are the target) | from_scratch, S budget | pass | 0.621 | 5 / 5 |
 
 ## Method
 
@@ -30,8 +30,9 @@ Value: skill = 1 - MSE / MSE of repeating the last observed frame (higher is bet
 | 778 | `vp_srvp_s778` | 0.618 | 0.000 | 0.000 | 1.783 -> 1.060 | pass |
 | 779 | `vp_srvp_s779` | 0.621 | 0.000 | 0.000 | 1.931 -> 1.070 | pass |
 | 780 | `vp_srvp_s780` | 0.618 | 0.000 | 0.000 | 1.756 -> 1.077 | pass |
+| 781 | `vp_srvp_s781` | 0.617 | 0.000 | 0.000 | 1.861 -> 1.066 | pass |
 
-All 4 finished seeds: mean 0.619, range 0.618 - 0.621 (failed runs included).
+All 5 finished seeds: mean 0.619, range 0.617 - 0.621 (failed runs included).
 
 ![training loss](curve.png)
 
